@@ -8,7 +8,7 @@ ADD https://freewebsitetemplates.com/download/rehabilitation-yoga/  /mnt/
 # Files download from urls to docker images 
 
 WORKDIR /data
-It sets working dir the for commands to execute $ if dir not present so to create dir 
+# It sets working dir the for commands to execute $ if dir not present so to create dir 
 
 ARG version = 0.0.1
 # build time argument app version
@@ -19,7 +19,5 @@ ENV env=prod{version}
 EXPOSE 80
 # TO port binding port number 
 
-USER user1
-
-CMD ["nginx","-g","daemon off;"]
-# Defalt command to run cont
+CMD ["nginx", "-g", "daemon off;"]
+# Default command to run container

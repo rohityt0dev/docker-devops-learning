@@ -10,7 +10,7 @@ ADD https://freewebsitetemplates.com/download/rehabilitation-yoga/  /mnt/
 WORKDIR /data
 # It sets working dir the for commands to execute $ if dir not present so to create dir 
 
-ARG version = 0.0.1
+ARG VERSION=0.0.1
 # build time argument app version
 
 ENV env=prod{version}
